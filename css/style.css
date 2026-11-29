@@ -6,6 +6,15 @@
   --accent: #1f7a6d;
   --line: #d5dedc;
 }
+
+body.dark {
+  --bg: #121817;
+  --card: #1d2625;
+  --ink: #eef2f1;
+  --muted: #9ab0ad;
+  --accent: #38b2a0;
+  --line: #2e3d3b;
+}
 * { box-sizing: border-box; }
 body {
   margin: 0;
