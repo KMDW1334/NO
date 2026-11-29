@@ -1,0 +1,53 @@
+:root {
+  --bg: #eef2f1;
+  --card: #ffffff;
+  --ink: #1d2b2a;
+  --muted: #6b7c7a;
+  --accent: #1f7a6d;
+  --warn: #b5532a;
+  --line: #d5dedc;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+main { max-width: 520px; margin: 0 auto; padding: 32px 16px 64px; }
+h1 { font-size: 1.4rem; margin: 0 0 20px; }
+h2 { font-size: 1.05rem; margin: 0 0 12px; }
+section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+.addon:empty { display: none; }
+#clock { font-size: 3.4rem; font-weight: 700; text-align: center; font-variant-numeric: tabular-nums; }
+#now-label { text-align: center; color: var(--muted); margin: 6px 0 0; }
+#now.running { border-color: var(--accent); }
+.row { display: flex; gap: 8px; align-items: center; }
+input { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+#text { flex: 1; }
+#est { width: 96px; }
+button {
+  font: inherit; padding: 10px 14px; border: 1px solid var(--accent);
+  background: var(--accent); color: #fff; border-radius: 8px; cursor: pointer;
+}
+button.ghost { background: transparent; color: var(--accent); }
+button.stop { background: var(--warn); border-color: var(--warn); }
+button:focus-visible, input:focus-visible { outline: 3px solid #8fd0c6; outline-offset: 2px; }
+ul { list-style: none; padding: 0; margin: 12px 0 0; }
+li { display: flex; align-items: center; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+li .body { flex: 1; min-width: 0; }
+li .title { word-break: break-all; }
+li .meta { font-size: 0.85rem; color: var(--muted); }
+li.done .title { text-decoration: line-through; color: var(--muted); }
+li.active .meta { color: var(--accent); font-weight: 600; }
+li button { padding: 6px 10px; font-size: 0.85rem; }
+#empty { color: var(--muted); text-align: center; margin: 12px 0 0; }
+.bar { height: 10px; background: var(--line); border-radius: 5px; overflow: hidden; margin: 6px 0 10px; }
+.bar > i { display: block; height: 100%; background: var(--accent); }
+.bar-label { display: flex; justify-content: space-between; font-size: 0.9rem; }
