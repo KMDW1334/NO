@@ -108,3 +108,8 @@ input.addEventListener("keydown", function (e) {
 
 render();
 renderTodos();
+const themeBtn = document.getElementById("theme-toggle");
+themeBtn.addEventListener("click", function () {
+  document.body.classList.toggle("dark");
+  themeBtn.textContent = document.body.classList.contains("dark") ? "☀️ 라이트모드" : "🌙 다크모드";
+});
